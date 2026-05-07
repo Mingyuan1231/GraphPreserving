@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+/coverage/
+/docs/build/
+
+/.CondaPkg/
+/.JuliaFormatter.toml.tmp
+
+Manifest.toml.tmp
+LocalPreferences.toml
