@@ -1,5 +1,7 @@
 # GraphPreserving
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20777380.svg)](https://doi.org/10.5281/zenodo.20777380)
+
 GraphPreserving is a Julia package for representing and simulating graph-preserving operations on graph states. It builds on [QuantumClifford.jl](https://github.com/QuantumSavory/QuantumClifford.jl) and [Graphs.jl](https://github.com/JuliaGraphs/Graphs.jl).
 
 This repository is currently intended as a private research library.
@@ -59,5 +61,9 @@ Pkg.test()
 
 ## Citation
 
-Citation metadata is available in [`CITATION.cff`](CITATION.cff). A DOI will
-be added after the first Zenodo archive is published.
+Citation metadata is available in [`CITATION.cff`](CITATION.cff).
+
+For version `v0.1.0`, cite:
+
+> Mingyuan1231. (2026). GraphPreserving (v0.1.0). Zenodo.
+> https://doi.org/10.5281/zenodo.20777381
