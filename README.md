@@ -56,3 +56,8 @@ The test suite exhaustively checks small graph states and gate permutations agai
 using Pkg
 Pkg.test()
 ```
+
+## Citation
+
+Citation metadata is available in [`CITATION.cff`](CITATION.cff). A DOI will
+be added after the first Zenodo archive is published.

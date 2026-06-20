@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "GraphPreserving"
+abstract: >-
+  A Julia package for representing and simulating graph-preserving
+  operations on graph states, built on QuantumClifford.jl and Graphs.jl.
+type: software
+authors:
+  - name: "Mingyuan1231"
+repository-code: "https://github.com/Mingyuan1231/GraphPreserving"
+version: "0.1.0"
+date-released: "2026-06-20"
+keywords:
+  - Julia
+  - graph states
+  - quantum information
+  - Clifford circuits
