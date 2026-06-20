@@ -1,6 +1,6 @@
 name = "GraphPreserving"
 uuid = "e9e1ba07-dfaa-4275-ac64-bb8445f582a2"
-authors = ["Mingyuan1231"]
+authors = ["Mingyuan Wang"]
 version = "0.1.0"
 
 [deps]

@@ -6,7 +6,9 @@ abstract: >-
   operations on graph states, built on QuantumClifford.jl and Graphs.jl.
 type: software
 authors:
-  - name: "Mingyuan1231"
+  - family-names: "Wang"
+    given-names: "Mingyuan"
+    affiliation: "University of Massachusetts Amherst"
 repository-code: "https://github.com/Mingyuan1231/GraphPreserving"
 version: "0.1.0"
 date-released: "2026-06-20"
