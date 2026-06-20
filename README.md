@@ -4,11 +4,11 @@
 
 GraphPreserving is a Julia package for representing and simulating graph-preserving operations on graph states. It builds on [QuantumClifford.jl](https://github.com/QuantumSavory/QuantumClifford.jl) and [Graphs.jl](https://github.com/JuliaGraphs/Graphs.jl).
 
-This repository is currently intended as a private research library.
+This repository is a research library under active development.
 
 ## Installation
 
-From Julia, install the private GitHub repository after authenticating with GitHub:
+From Julia, install the GitHub repository with:
 
 ```julia
 using Pkg
