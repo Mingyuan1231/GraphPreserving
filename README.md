@@ -63,7 +63,9 @@ Pkg.test()
 
 Citation metadata is available in [`CITATION.cff`](CITATION.cff).
 
-For version `v0.1.0`, cite:
+Archived releases are available from Zenodo under the concept DOI
+[`10.5281/zenodo.20777380`](https://doi.org/10.5281/zenodo.20777380).
 
-> Mingyuan1231. (2026). GraphPreserving (v0.1.0). Zenodo.
-> https://doi.org/10.5281/zenodo.20777381
+## License
+
+GraphPreserving is available under the [MIT License](LICENSE).

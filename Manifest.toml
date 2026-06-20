@@ -127,7 +127,7 @@ version = "6.3.0+2"
 deps = ["Distributions", "Graphs", "LinearAlgebra", "QuantumClifford", "Random"]
 path = "."
 uuid = "e9e1ba07-dfaa-4275-ac64-bb8445f582a2"
-version = "0.1.0"
+version = "0.1.1"
 
 [[deps.Graphs]]
 deps = ["ArnoldiMethod", "DataStructures", "Inflate", "LinearAlgebra", "Random", "SimpleTraits", "SparseArrays", "Statistics"]
@@ -243,7 +243,7 @@ uuid = "2edaba10-b0f1-5616-af89-8c11ac63239a"
 version = "0.53.3"
 
 [[deps.OpenBLAS32_jll]]
-deps = ["Artifacts", "CompilerSupportLibraries_jll", "JLLWrappers", "Libdl"]
+deps = ["Artifacts", "CompilerSupportLibraries_jll", "JLLWrappers", "Libdl", "libblastrampoline_jll"]
 git-tree-sha1 = "dd0d9979377e43918a80486a562ddedcc6d9bdf3"
 uuid = "656ef2d0-ae68-5445-9ca0-591084a874a2"
 version = "0.3.33+0"

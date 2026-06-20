@@ -5,12 +5,13 @@ abstract: >-
   A Julia package for representing and simulating graph-preserving
   operations on graph states, built on QuantumClifford.jl and Graphs.jl.
 type: software
+license: MIT
 authors:
   - family-names: "Wang"
     given-names: "Mingyuan"
     affiliation: "University of Massachusetts Amherst"
 repository-code: "https://github.com/Mingyuan1231/GraphPreserving"
-version: "0.1.0"
+version: "0.1.1"
 date-released: "2026-06-20"
 keywords:
   - Julia
