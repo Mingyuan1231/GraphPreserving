@@ -1,0 +1,111 @@
+{
+  "signed_Pauli_images_checked": 88,
+  "H_code_to_paper": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 6,
+    "5": 5,
+    "6": 4
+  },
+  "B_code_to_paper": {
+    "1": 3,
+    "2": 2,
+    "3": 4,
+    "4": 5,
+    "5": 7,
+    "6": 6,
+    "7": 8,
+    "8": 1
+  },
+  "displayed_operations": [
+    {
+      "step": 1,
+      "group": "H",
+      "code_index": 6,
+      "paper_index": 4,
+      "copies": [
+        2,
+        4
+      ],
+      "leaf": 0
+    },
+    {
+      "step": 2,
+      "group": "B",
+      "code_index": 5,
+      "paper_index": 7,
+      "copies": [
+        5,
+        4
+      ],
+      "leaf": 5
+    },
+    {
+      "step": 3,
+      "group": "H",
+      "code_index": 6,
+      "paper_index": 4,
+      "copies": [
+        2,
+        1
+      ],
+      "leaf": 0
+    },
+    {
+      "step": 4,
+      "group": "H",
+      "code_index": 4,
+      "paper_index": 6,
+      "copies": [
+        2,
+        3
+      ],
+      "leaf": 0
+    },
+    {
+      "step": 5,
+      "group": "H",
+      "code_index": 3,
+      "paper_index": 3,
+      "copies": [
+        2,
+        5
+      ],
+      "leaf": 0
+    },
+    {
+      "step": 6,
+      "group": "H",
+      "code_index": 3,
+      "paper_index": 3,
+      "copies": [
+        5,
+        4
+      ],
+      "leaf": 0
+    },
+    {
+      "step": 8,
+      "group": "H",
+      "code_index": 6,
+      "paper_index": 4,
+      "copies": [
+        2,
+        4
+      ],
+      "leaf": 0
+    },
+    {
+      "step": 9,
+      "group": "B",
+      "code_index": 6,
+      "paper_index": 6,
+      "copies": [
+        5,
+        3
+      ],
+      "leaf": 5
+    }
+  ]
+}

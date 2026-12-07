@@ -6,6 +6,10 @@ GraphPreserving is a Julia package for representing and simulating graph-preserv
 
 This repository is a research library under active development.
 
+## Reproducing the paper
+
+The [reproduction directory](reproduction/) contains the data, selected circuits, and Python scripts for *Efficient Graph State Purification with Factorized Graph-Preserving Operations across Local Clifford Orbits*. Its [guide](reproduction/README.md) maps figure and table numbers between the preprint and journal manuscript and explains how to verify the numerical results independently of the Julia package.
+
 ## Installation
 
 From Julia, install the GitHub repository with:

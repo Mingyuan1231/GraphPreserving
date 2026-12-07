@@ -1,0 +1,48 @@
+{
+  "independent_node_readouts": {
+    "seed": 20261120,
+    "trials": 10000000,
+    "batch": 100000,
+    "input_fidelity": 0.8,
+    "per_gate_error": 0.01,
+    "readout_flip_probability": 0.01,
+    "passed_step7": 4322161,
+    "accepted": 1518251,
+    "accepted_target": 1493683,
+    "P_success": 0.1518251,
+    "P_success_95pct_Wilson": [
+      0.1516028195135814,
+      0.152047647986224
+    ],
+    "F_out": 0.9838182224151343,
+    "F_out_95pct_Wilson": [
+      0.9836162950306936,
+      0.9840177015046941
+    ],
+    "exact_P_success": 0.15181317726040178,
+    "exact_F_out": 0.9836307208004816
+  },
+  "one_pass_fail_bit_per_measured_copy": {
+    "seed": 20261121,
+    "trials": 10000000,
+    "batch": 100000,
+    "input_fidelity": 0.8,
+    "per_gate_error": 0.01,
+    "readout_flip_probability": 0.01,
+    "passed_step7": 4460671,
+    "accepted": 1853299,
+    "accepted_target": 1823171,
+    "P_success": 0.1853299,
+    "P_success_95pct_Wilson": [
+      0.185089190263141,
+      0.18557085149521238
+    ],
+    "F_out": 0.9837435837390512,
+    "F_out_95pct_Wilson": [
+      0.9835605125407543,
+      0.9839246495650851
+    ],
+    "exact_P_success": 0.18519276181113453,
+    "exact_F_out": 0.9839238042048702
+  }
+}
